@@ -17,4 +17,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 The project is deployed with Live demo:
-weather-app-seven-beta-26.vercel.app
+[weather-app-seven-beta-26.vercel.app](https://weather-app-seven-beta-26.vercel.app/)
